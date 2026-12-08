@@ -26,7 +26,7 @@ jobs:
           test -f app/pubspec.yaml
 
       - name: Setup Flutter
-        uses: subosito/flutter-action@v1.1
+        uses: subosito/flutter-action@v1
         with:
           channel: stable
 
